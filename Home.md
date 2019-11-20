@@ -7,6 +7,9 @@
 * Versão: 1.2 - Removido arquivos de configuração e deletado o mapa para readicionar as marcações corretas.
 * Versão: 1.1 - Removido client antigo que continha vírus.
 
+### PREVIEW:
+
+![PREVIEW - VERSÃO 1.3](https://github.com/gabrielfarre/Instalador-Furia_OT/blob/master/Arquivo%201.png?raw=true)
 
 ### DOWNLOAD:
 
