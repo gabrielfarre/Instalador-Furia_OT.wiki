@@ -1,0 +1,1 @@
+Todos os Direitos reservados à Furia OT - 2019. https://www.furiaot.com
