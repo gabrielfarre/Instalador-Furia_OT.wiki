@@ -6,6 +6,7 @@
 * Versão: 1.3 - Removido arquivos que não tem ligação com o servidor e atualizado as páginas de instalação.
 * Versão: 1.2 - Removido arquivos de configuração e deletado o mapa para readicionar as marcações corretas.
 * Versão: 1.1 - Removido client antigo que continha vírus.
+* Versão: 1.0 - Criação de arquivos e alteração de ícone no final da instalação.
 
 ### PREVIEW:
 
