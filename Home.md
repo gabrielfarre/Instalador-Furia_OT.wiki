@@ -1,1 +1,30 @@
-Bem vindo (a) à Página de Informações sobre o Instalador.
+## Bem vindo (a) à Página de Informações sobre o Instalador.
+
+### ATUALIZAÇÕES:
+
+
+* Versão: 1.3 - Removido arquivos que não tem ligação com o servidor e atualizado as páginas de instalação.
+* Versão: 1.2 - Removido arquivos de configuração e deletado o mapa para readicionar as marcações corretas.
+* Versão: 1.1 - Removido client antigo que continha vírus.
+
+
+### DOWNLOAD:
+
+Para efetuar o download do instalador:
+
+Versão: 1.3 - **Disponível** - [**DOWNLOAD**](https://www.mediafire.com/file/maxgoxo8453cu1g/Instalador_-_Furia_OT_-_12_-_V1.3.exe/file).
+
+Versão: 1.2 - **Removida**.
+
+Versão: 1.1 - **Removida**.
+
+Versão: 1.0 - **Removida**.
+
+==================================
+
+Scan: 
+
+Tamanho do arquivo: **108.94** MB.
+
+Escolha a versão que esteja **disponível**.
+
