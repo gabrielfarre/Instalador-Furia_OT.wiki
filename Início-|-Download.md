@@ -1,4 +1,4 @@
-## Bem vindo (a) à Página de Informações sobre o Instalador.
+## Bem vindo (a) a Página de Download do Instalador.
 
 ### ATUALIZAÇÕES:
 
