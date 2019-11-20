@@ -1,0 +1,1 @@
+Bem vindo (a) à Página de Informações sobre o Instalador.
