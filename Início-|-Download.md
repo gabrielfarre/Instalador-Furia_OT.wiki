@@ -11,7 +11,7 @@
 
 ### PREVIEW:
 
-![PREVIEW - VERSÃO 1.3](https://github.com/gabrielfarre/Instalador-Furia_OT/blob/master/Arquivo%201.png?raw=true)
+![Preview  - 1.5 - https://www.furiaot.com](https://github.com/gabrielfarre/Instalador-Furia_OT/blob/master/Preview%20-%201.5.png?raw=true)
 
 ### DOWNLOAD:
 
