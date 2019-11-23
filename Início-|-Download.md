@@ -35,7 +35,7 @@ Escolha a versão que esteja **disponível**.
 
 * Qualquer doação para me ajudar, é válida. Utilize algumas formas abaixo:
 
-### Métodos para ajudar:
+### Métodos para doação:
 
 * Para doar pelo Paypal - E-mail: gabrielfarre@outlook.com
 * Para doar pelo Pagseguro - Me mande um e-mail com o valor que queira ajudar e enviarei o link.
