@@ -38,7 +38,6 @@ Escolha a versão que esteja **disponível**.
 ### Métodos para doação:
 
 * Para doar pelo Paypal - E-mail: gabrielfarre@outlook.com
-* Para doar pelo Pagseguro - Me mande um e-mail com o valor que queira ajudar e enviarei o link.
 * Utilize o Brave Browser - Ajuda após 30 dias: [DOWNLOAD](https://brave.com/gab976)
 
 
