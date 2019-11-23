@@ -35,7 +35,7 @@ Escolha a versão que esteja **disponível**.
 
 * Qualquer doação para me ajudar, é válida. Utilize algumas formas abaixo:
 
-### Métodos para doação:
+### Métodos para apoiar:
 
 * Para doar pelo Paypal - E-mail: gabrielfarre@outlook.com
 * Utilize o Brave Browser - Ajuda após 30 dias: [DOWNLOAD](https://brave.com/gab976)
