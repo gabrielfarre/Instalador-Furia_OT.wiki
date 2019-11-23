@@ -19,7 +19,7 @@ Para efetuar o download do instalador:
 
 Versão: 1.5 - **Disponível** - [**DOWNLOAD**](https://www.mediafire.com/file/sa1588uzjqsxv66/Instalador_-_Furia_OT_-_12_-_V1.5.exe/file).
 
-Versão: 1.3 - **Disponível** - [**DOWNLOAD**](https://www.mediafire.com/file/maxgoxo8453cu1g/Instalador_-_Furia_OT_-_12_-_V1.3.exe/file).
+Versão: 1.3 - **Disponível - Será removido 23/11 às 13:00.** - [**DOWNLOAD**](https://www.mediafire.com/file/maxgoxo8453cu1g/Instalador_-_Furia_OT_-_12_-_V1.3.exe/file).
 
 Versão: 1.2 - **Removida**.
 
@@ -32,6 +32,7 @@ Versão: 1.0 - **Removida**.
 Scan: [ABRIR.](https://www.virustotal.com/gui/file/34f021e400ec1e552c3e37ecd05dcfc73e0bc0fd959464f13711ee6cab6850fb/detection)
 
 Tamanho do arquivo - Versão: 1.3: **108.94** MB.
+
 Tamanho do arquivo - Versão: 1.5: **109.30** MB.
 
 Escolha a versão que esteja **disponível**.
