@@ -23,7 +23,7 @@ Versão: 1.2 - **Removida**.
 
 ==================================
 
-Scan: [ABRIR.](https://www.virustotal.com/gui/file/34f021e400ec1e552c3e37ecd05dcfc73e0bc0fd959464f13711ee6cab6850fb/detection)
+Scan: [ABRIR.](https://www.virustotal.com/gui/file/02c7ab6eeabb7a80c189a339d82a07d3ca96a8eab1c4aa18729ac470778e3ff5/detection)
 
 Tamanho do arquivo - Versão: 1.3: **108.94** MB.
 
