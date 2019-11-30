@@ -16,9 +16,9 @@ Para efetuar o download do instalador:
 
 Versão: 1.6 - **Disponível** - [**DOWNLOAD**](https://www.mediafire.com/file/3pb5rono5lufrfc/Instalador_-_Furia_OT_-_12_-_V1.6.exe/file).
 
-Versão: 1.3 - **Removida**.
+Versão: 1.5 - **Removida**.
 
-Versão: 1.2 - **Removida**.
+Versão: 1.3 - **Removida**.
 
 ==================================
 
