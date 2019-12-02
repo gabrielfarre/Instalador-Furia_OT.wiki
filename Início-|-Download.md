@@ -9,7 +9,7 @@
 
 ### PREVIEW:
 
-![Preview  - 1.5/1.6 - https://www.furiaot.com](https://github.com/gabrielfarre/Instalador-Furia_OT/blob/master/Preview%20-%201.5.png?raw=true)
+![Preview  - 1.5/1.6 - https://www.furiaot.com](https://github.com/gabrielfarre/Instalador-Furia_OT/blob/master/FuriaRPG.PNG?raw=true)
 
 ### DOWNLOAD:
 
