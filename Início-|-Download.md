@@ -28,6 +28,8 @@ Tamanho do arquivo - Versão: 1.6: **109.31** MB.
 
 Escolha a versão que esteja **disponível**.
 
+==================================
+
 ### APOIE O CRIADOR
 
 * Qualquer doação para me ajudar, é válida. Utilize algumas formas abaixo:
