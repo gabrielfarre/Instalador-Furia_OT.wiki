@@ -2,10 +2,9 @@
 
 ### ATUALIZAÇÕES:
 
+* Versão: 1.7 - Alterado o local de instalação do cliente e adicionada marcações novas.
 * Versão: 1.6 - V2 - Corrigido o nome do instalador e informações pendentes. Em breve, será alterado a imagem.
 * Versão: 1.6 - Modificado o instalador para apresentar informações sobre os atalhos e corrigido as markers.
-* Versão: 1.5 - Modificado o instalador para ficar em tela cheia e adicionado novas informações.
-* Versão: 1.3 - Removido arquivos que não tem ligação com o servidor e atualizado as páginas de instalação.
 
 ### PREVIEW:
 
@@ -15,19 +14,17 @@
 
 Para efetuar o download do instalador:
 
-Versão: 1.6 - V2- **Disponível** - [**DOWNLOAD**](https://www.mediafire.com/file/bqjbcxbniss393b/Instalador_-_Furia_RPG_-_12.15_-_V1.6.exe/file).
+Versão: 1.7 - **Disponível** - [**DOWNLOAD**](https://www.mediafire.com/file/py9ews5sv5tz8qf/Instalador_-_Furia_RPG_-_12_-_V1.7.exe/file).
+
+Versão: 1.6 - V2- **Removida**.
 
 Versão: 1.6 - **Removida**.
 
-Versão: 1.5 - **Removida**.
-
-Versão: 1.3 - **Removida**.
-
 ==================================
 
-Scan: [ABRIR.](https://www.virustotal.com/gui/file/444eab1a9bb53a6e1d6fd3119b874e04634f7fb321aa0729e96bbca13c3d5917/detection)
+Scan: [ABRIR.](https://www.virustotal.com/gui/file/ea5dd7a717b5ac769028fa1e6e26d639a9830fe07cb4d6a774e985f3993f4e25/detection)
 
-Tamanho do arquivo - Versão: 1.6: **109.31** MB.
+Tamanho do arquivo - Versão: 1.7: **109.31** MB.
 
 Escolha a versão que esteja **disponível**.
 
