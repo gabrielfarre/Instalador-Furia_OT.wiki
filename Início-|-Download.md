@@ -24,7 +24,7 @@ Versão: 1.6 - **Removida**.
 
 Scan: [ABRIR.](https://www.virustotal.com/gui/file/ea5dd7a717b5ac769028fa1e6e26d639a9830fe07cb4d6a774e985f3993f4e25/detection)
 
-Tamanho do arquivo - Versão: 1.7: **109.31** MB.
+Tamanho do arquivo - Versão: 1.7: **109.33** MB.
 
 Escolha a versão que esteja **disponível**.
 
