@@ -14,7 +14,7 @@
 
 Para efetuar o download do instalador:
 
-Versão: 1.8 - **DISPONÍVEL** - [**[DOWNLOAD](https://ouo.io/HKxjAL)*].
+Versão: 1.8 - **DISPONÍVEL** - [**[DOWNLOAD](https://ouo.io/HKxjAL)**].
 
 Versão: 1.8 - **DISPONÍVEL S/ PROPAGANDA** - [**[DOWNLOAD](https://www.mediafire.com/file/4m9a19bz5fj1jmd/Instalador_-_Furia_RPG_-_12_-_V1.8.exe/file)**]
 
