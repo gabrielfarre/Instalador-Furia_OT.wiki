@@ -20,6 +20,8 @@ Versão: 1.8 - **DISPONÍVEL S/ PROPAGANDA** - [**[DOWNLOAD](https://www.mediafi
 
 *Não há propagandas no instalador, apenas no link para abertura do site de download do mesmo.
 
+** Verifique se é humano, aguarde 3 segundos e clique no "GET LINK" que será redirecionado para a página de download.
+
 ==================================
 
 Scan: [ABRIR.](https://www.virustotal.com/gui/file/ea5dd7a717b5ac769028fa1e6e26d639a9830fe07cb4d6a774e985f3993f4e25/detection)
