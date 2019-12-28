@@ -2,7 +2,7 @@
 
 ### ATUALIZAÇÕES:
 
-* Versão: 1.8 - Alterado o local de instalação do cliente e adicionada marcações novas.
+* Versão: 1.8 - Alterado o background do instalador e icones.
 * Versão: 1.7 - Alterado o local de instalação do cliente e adicionada marcações novas.
 * Versão: 1.6 - V2 - Corrigido o nome do instalador e informações pendentes. Em breve, será alterado a imagem.
 
