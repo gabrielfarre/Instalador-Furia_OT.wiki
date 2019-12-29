@@ -1,1 +1,1 @@
-Todos os Direitos reservados à Furia OT - 2019. https://www.furiaot.com
+Todos os Direitos reservados à FURIA OT / FURIA RPG - 2019. https://www.furiaot.com
