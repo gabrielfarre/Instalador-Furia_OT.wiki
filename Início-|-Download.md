@@ -2,9 +2,9 @@
 
 ### ATUALIZAÇÕES:
 
+* Versão: 1.9 - Alterado os icones do instalador e desinstalador, juntamente com o do Executável.
 * Versão: 1.8 - Alterado o background do instalador e icones.
 * Versão: 1.7 - Alterado o local de instalação do cliente e adicionada marcações novas.
-* Versão: 1.6 - V2 - Corrigido o nome do instalador e informações pendentes. Em breve, será alterado a imagem.
 
 ### PREVIEW:
 
@@ -14,9 +14,9 @@
 
 Para efetuar o download do instalador:
 
-Versão*: 1.8 - **DISPONÍVEL** - [**[DOWNLOAD](https://ouo.io/HKxjAL)**].
+Versão*: 1.9 - **DISPONÍVEL** - [**[DOWNLOAD](https://ouo.io/XROw6a)**].
 
-Versão: 1.8 - **DISPONÍVEL S/ PROPAGANDA** - [**[DOWNLOAD](https://www.mediafire.com/file/4m9a19bz5fj1jmd/Instalador_-_Furia_RPG_-_12_-_V1.8.exe/file)**]
+Versão: 1.9 - **DISPONÍVEL S/ PROPAGANDA** - [**[DOWNLOAD](https://www.mediafire.com/file/jddfgkufjwragqf/Instalador_-_Furia_RPG_-_12_-_V1.9.exe/file)**]
 
 *Não há propagandas no instalador, apenas no link para abertura do site de download do mesmo.
 
@@ -26,7 +26,7 @@ Versão: 1.8 - **DISPONÍVEL S/ PROPAGANDA** - [**[DOWNLOAD](https://www.mediafi
 
 Scan: [ABRIR.](https://www.virustotal.com/gui/file/ea5dd7a717b5ac769028fa1e6e26d639a9830fe07cb4d6a774e985f3993f4e25/detection)
 
-Tamanho do arquivo - Versão: 1.8: **110.59** MB.
+Tamanho do arquivo - Versão: 1.9: **110.55** MB.
 
 Escolha a versão que esteja **disponível**.
 
