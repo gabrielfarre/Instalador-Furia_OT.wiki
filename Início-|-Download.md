@@ -2,21 +2,17 @@
 
 ### ATUALIZAÇÕES:
 
-* Versão: 1.9 - Alterado os icones do instalador e desinstalador, juntamente com o do Executável.
-* Versão: 1.8 - Alterado o background do instalador e icones.
-* Versão: 1.7 - Alterado o local de instalação do cliente e adicionada marcações novas.
+* Versão: 2.0 - Alterada as imagens de fundo e itens do inicializador do jogo / As regras do instalador também foram aplicadas e os icones alterados.
 
 ### PREVIEW:
 
-![Preview  - 1.8 - https://www.furiaot.com](https://github.com/gabrielfarre/Instalador-Furia_OT/blob/master/Version1.8.png?raw=true)
+![Preview  - 2.0 - https://www.furiaot.com](https://github.com/gabrielfarre/Instalador-Furia_OT/blob/master/Furia%20RPG.PNG?raw=true)
 
 ### DOWNLOAD:
 
 Para efetuar o download do instalador:
 
-Versão*: 1.9 - **DISPONÍVEL** - [**[DOWNLOAD](https://ouo.io/XROw6a)**].
-
-Versão: 1.9 - **DISPONÍVEL S/ PROPAGANDA** - [**[DOWNLOAD](https://www.mediafire.com/file/jddfgkufjwragqf/Instalador_-_Furia_RPG_-_12_-_V1.9.exe/file)**]
+Versão*: 2.0 - **DISPONÍVEL** - [**[DOWNLOAD](https://www.mediafire.com/file/cam9tq6qe0lcz4o/Instalador_-_Furia_RPG_-_12_-_V2.0.exe/file)**].
 
 *Não há propagandas no instalador, apenas no link para abertura do site de download do mesmo.
 
@@ -26,7 +22,7 @@ Versão: 1.9 - **DISPONÍVEL S/ PROPAGANDA** - [**[DOWNLOAD](https://www.mediafi
 
 Scan: [ABRIR.](https://www.virustotal.com/gui/file/ea5dd7a717b5ac769028fa1e6e26d639a9830fe07cb4d6a774e985f3993f4e25/detection)
 
-Tamanho do arquivo - Versão: 1.9: **110.55** MB.
+Tamanho do arquivo - Versão: 2.0: **110.80** MB.
 
 Escolha a versão que esteja **disponível**.
 
