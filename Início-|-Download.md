@@ -12,11 +12,13 @@
 
 Para efetuar o download do instalador:
 
-Versão*: 2.5 - 12.31 - **NOVA/DISPONÍVEL** - [**[DOWNLOAD](https://mega.nz/#!vZcgEKgR!GOh9gk1SAoY04FyW57sb_0DuZCM87-wz6QqTcfMX0bM)**].
+Versão*: 2.5 - 12.31 - **NOVA/NÃO DISPONÍVEL** - [**[DOWNLOAD](https://mega.nz/#!vZcgEKgR)**].
 
-Versão*: 2.0 - 12.15 - **ANTIGO/DISPONÍVEL** - [**[DOWNLOAD](https://www.mediafire.com/file/cam9tq6qe0lcz4o/Instalador_-_Furia_RPG_-_12_-_V2.0.exe/file)**].
+Versão**: 2.0 - 12.15 - **ANTIGO/DISPONÍVEL** - [**[DOWNLOAD](https://www.mediafire.com/file/cam9tq6qe0lcz4o/Instalador_-_Furia_RPG_-_12_-_V2.0.exe/file)**].
 
 *Não há propagandas no instalador, apenas no link para abertura do site de download do mesmo.
+
+** A Versão: 12.31 ainda não está disponível para funcionamento. Ou seja, no momento só a versão 12.15 estará funcionando no servidor!
 
 ==================================
 
