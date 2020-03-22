@@ -22,7 +22,7 @@ Versão*: 2.0 - 12.15 - **ANTIGO/DISPONÍVEL** - [**[DOWNLOAD](https://www.media
 
 Scan: [ABRIR.](https://www.virustotal.com/gui/file/1f7eb58ce889b9e847cf61526c9f637fbe6faddac4735cdf402c2dd6ab6cfdc6/detection)
 
-Tamanho do arquivo - Versão: 2.5: **117** MB.
+Tamanho do arquivo - Versão: 2.5: **117.2** MB.
 
 Escolha a versão que esteja **disponível**.
 
