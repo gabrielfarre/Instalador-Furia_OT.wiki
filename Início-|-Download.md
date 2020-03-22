@@ -2,27 +2,27 @@
 
 ### ATUALIZAÇÕES:
 
-* Versão: 2.0 - Alterada as imagens de fundo e itens do inicializador do jogo / As regras do instalador também foram aplicadas e os icones alterados.
+* Versão: 2.5 - O Cliente do servidor foi totalmente reformulado, incluído a nova versão 12.31, foi alterado as imagens de fundo do cliente.
 
 ### PREVIEW:
 
-![Preview  - 2.0 - https://www.furiaot.com](https://github.com/gabrielfarre/Instalador-Furia_OT/blob/master/Furia%20RPG.PNG?raw=true)
+![Preview  - 2.5 - https://www.furiaot.com](https://github.com/gabrielfarre/Instalador-Furia_OT/blob/master/versao12.31.PNG?raw=true)
 
 ### DOWNLOAD:
 
 Para efetuar o download do instalador:
 
-Versão*: 2.0 - **DISPONÍVEL** - [**[DOWNLOAD](https://www.mediafire.com/file/cam9tq6qe0lcz4o/Instalador_-_Furia_RPG_-_12_-_V2.0.exe/file)**].
+Versão*: 2.5 - 12.31 - **NOVA/DISPONÍVEL** - [**[DOWNLOAD](https://mega.nz/#!vZcgEKgR!GOh9gk1SAoY04FyW57sb_0DuZCM87-wz6QqTcfMX0bM)**].
+
+Versão*: 2.0 - 12.15 - **ANTIGO/DISPONÍVEL** - [**[DOWNLOAD](https://www.mediafire.com/file/cam9tq6qe0lcz4o/Instalador_-_Furia_RPG_-_12_-_V2.0.exe/file)**].
 
 *Não há propagandas no instalador, apenas no link para abertura do site de download do mesmo.
 
-** Verifique se é humano, aguarde 3 segundos e clique no "GET LINK" que será redirecionado para a página de download.
-
 ==================================
 
-Scan: [ABRIR.](https://www.virustotal.com/gui/file/ea5dd7a717b5ac769028fa1e6e26d639a9830fe07cb4d6a774e985f3993f4e25/detection)
+Scan: [ABRIR.](https://www.virustotal.com/gui/file/1f7eb58ce889b9e847cf61526c9f637fbe6faddac4735cdf402c2dd6ab6cfdc6/detection)
 
-Tamanho do arquivo - Versão: 2.0: **110.80** MB.
+Tamanho do arquivo - Versão: 2.5: **117** MB.
 
 Escolha a versão que esteja **disponível**.
 
