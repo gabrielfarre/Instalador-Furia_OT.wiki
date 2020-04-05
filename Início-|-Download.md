@@ -12,9 +12,7 @@
 
 Para efetuar o download do instalador:
 
-Versão*: 2.5 - 12.31 - **NOVA/NÃO DISPONÍVEL** - [**[DOWNLOAD](https://mega.nz/#!rYd2wQjB)**].
-
-Versão**: 2.0 - 12.15 - **ANTIGO/DISPONÍVEL** - [**[DOWNLOAD](https://www.mediafire.com/file/cam9tq6qe0lcz4o/Instalador_-_Furia_RPG_-_12_-_V2.0.exe/file)**].
+Versão*: 2.5 - 12.31 - **NOVA/DISPONÍVEL** - [**[DOWNLOAD](https://mega.nz/file/HU0DCKZR#nyhpU-jY6-UPqlIVOJxFx7flGKruXWu8WxhM3Yd495Q)**].
 
 *Não há propagandas no instalador, apenas no link para abertura do site de download do mesmo.
 
