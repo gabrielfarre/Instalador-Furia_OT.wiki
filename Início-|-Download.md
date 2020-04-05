@@ -12,7 +12,7 @@
 
 Para efetuar o download do instalador:
 
-Versão*: 2.5 - 12.31 - **NOVA/DISPONÍVEL** - [**[DOWNLOAD](https://mega.nz/file/HU0DCKZR#nyhpU-jY6-UPqlIVOJxFx7flGKruXWu8WxhM3Yd495Q)**].
+Versão*: 2.5 - 12.31 - **NOVA/DISPONÍVEL** - [**[DOWNLOAD](https://mega.nz/file/rEVWWIRB#qov9f5bO0Sv_woBktSSt1kix9oMFvsn1jdO69u6YOy0)**].
 
 *Não há propagandas no instalador, apenas no link para abertura do site de download do mesmo.
 
